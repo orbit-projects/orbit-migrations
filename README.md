@@ -5,7 +5,9 @@ contract. Install one SQL provider separately, such as SQLite for local developm
 package does not install a database driver, ORM, or web framework.
 
 ```bash
-python -m pip install orbit-data orbit-sql orbit-sql-sqlite orbit-migrations
+# Run from the Orbit workspace root after checking out these sibling repositories.
+python -m pip install \
+  -e ./orbit-data -e ./orbit-sql -e ./orbit-sql-sqlite -e ./orbit-migrations
 ```
 
 Define ordered, asynchronous migration callbacks and give them to a runner:
